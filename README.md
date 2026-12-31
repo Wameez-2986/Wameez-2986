@@ -19,7 +19,7 @@
 
 - 👨‍💻 All of my projects are available at [https://syed-wameez-ahmed.vercel.app/](https://syed-wameez-ahmed.vercel.app/)
 
-- 📫 How to reach me **syedwameez67gmail.com**
+- 📫 How to reach me **@syedwameez67gmail.com**
 
 - 🎯 Goal: **Build products that solve real-world problems at scale**
 
